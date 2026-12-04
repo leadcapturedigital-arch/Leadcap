@@ -1,0 +1,6 @@
+{
+  "name": "Orchard Press",
+  "description": "Small-batch cold-pressed organic juices, wellness shots, and seasonal blends pressed daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
